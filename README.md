@@ -21,3 +21,9 @@ Native CSS/SVG and React, no new packages. Identity particle interaction, concep
 
 ## V5.1 identity refinement
 Restores the original V4 SVG identity, orbit and scanner. Decode Mode retains conceptual exploded layers. Project sequences, circuit and terminal are unchanged. No new dependencies.
+
+## V6
+Hash-addressable project pages (`#build/EventPulse` etc.), interactive conceptual node explorer, searchable keyboard command palette. No new dependencies. Architecture is illustrative, not source-audited. V5.1 identity retained unchanged. Screenshots and live LeetCode data not included.
+
+## V7
+Dependency atlas uses existing portfolio stack mappings (not repository analysis). GitHub explorer retrieves up to 100 public repositories, caches for 15 minutes, supports search and hiding forks. Decode inspector shows viewport coordinates and dimensions; pinned values are snapshots. Local diagnostics display viewport, pixel ratio and motion preference. LeetCode remains a profile link and resume snapshot. No added dependencies.
