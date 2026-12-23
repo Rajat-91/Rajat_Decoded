@@ -12,3 +12,6 @@ Enable Decode Mode and scroll below the hero metrics. The five explorer tabs pro
 
 ## V3.0
 Decode Mode now includes a DOM-region inspector with pin/clear, simulation play/pause/speed controls, animated links, and a telemetry section. GitHub public API data is cached locally for 15 minutes; refresh can encounter public API rate limits. LeetCode is a profile link and clearly labeled resume snapshot, not a live API integration. Architecture simulations remain illustrative. The inspector uses authored region descriptions, not React runtime internals.
+
+## V4
+Native CSS motion, session-only skippable intro, scroll progress and reveals, animated schematic, project hover states and case-study overlays with direct repository links. No additional packages. Case studies are based on supplied descriptions and prior project information; diagrams are conceptual, not source-audited. No live demo URLs or screenshots invented. RaftLab is included as an exploratory project. Test locally with npm run dev and npm run build.
