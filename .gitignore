@@ -1,14 +1,28 @@
+# Dependencies
 node_modules/
+
+# Production build
 dist/
 dist-ssr/
+
+# Vercel local configuration
+.vercel/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Logs
 *.log
-*.local
-*.tsbuildinfo
-.vite/
-.vercel/
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
-coverage/
+
+# TypeScript cache
+*.tsbuildinfo

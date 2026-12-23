@@ -30,3 +30,6 @@ Dependency atlas uses existing portfolio stack mappings (not repository analysis
 
 ## V8.0
 Adds active-section navigation, engineering timeline, keyboard focus styles, mobile refinements, frame-throttled pointer effects, favicon and SEO metadata. Copy the complete source (including index.html and public/favicon.svg). Live LeetCode, real screenshots, absolute social preview image URL and browser audit remain pending. No new dependencies.
+
+## V9 deployment
+Import the repository into Vercel as Vite. Run npm install and npm run build locally first. The /api/leetcode serverless function is available on Vercel (or via Vercel CLI dev), not plain Vite dev. LeetCode uses an unofficial public GraphQL endpoint which may block requests; the UI falls back to the labelled résumé snapshot. Add project screenshots using public/screenshots/README.txt. Architecture and case studies remain description-based, not source-audited. After deployment, add the actual canonical URL and absolute social image URL to index.html. No credentials required.
