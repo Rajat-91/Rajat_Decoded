@@ -27,3 +27,6 @@ Hash-addressable project pages (`#build/EventPulse` etc.), interactive conceptua
 
 ## V7
 Dependency atlas uses existing portfolio stack mappings (not repository analysis). GitHub explorer retrieves up to 100 public repositories, caches for 15 minutes, supports search and hiding forks. Decode inspector shows viewport coordinates and dimensions; pinned values are snapshots. Local diagnostics display viewport, pixel ratio and motion preference. LeetCode remains a profile link and resume snapshot. No added dependencies.
+
+## V8.0
+Adds active-section navigation, engineering timeline, keyboard focus styles, mobile refinements, frame-throttled pointer effects, favicon and SEO metadata. Copy the complete source (including index.html and public/favicon.svg). Live LeetCode, real screenshots, absolute social preview image URL and browser audit remain pending. No new dependencies.
