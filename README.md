@@ -15,3 +15,9 @@ Decode Mode now includes a DOM-region inspector with pin/clear, simulation play/
 
 ## V4
 Native CSS motion, session-only skippable intro, scroll progress and reveals, animated schematic, project hover states and case-study overlays with direct repository links. No additional packages. Case studies are based on supplied descriptions and prior project information; diagrams are conceptual, not source-audited. No live demo URLs or screenshots invented. RaftLab is included as an exploratory project. Test locally with npm run dev and npm run build.
+
+## V5 signature experience
+Native CSS/SVG and React, no new packages. Identity particle interaction, conceptual exploded layer stack, five illustrative project sequences with replay, scroll circuit and local command terminal. These are not live project executions. Build and browser verification required locally.
+
+## V5.1 identity refinement
+Restores the original V4 SVG identity, orbit and scanner. Decode Mode retains conceptual exploded layers. Project sequences, circuit and terminal are unchanged. No new dependencies.
