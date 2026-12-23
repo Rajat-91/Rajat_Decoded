@@ -9,3 +9,6 @@ Content is based on supplied resumes and earlier project descriptions. Statistic
 
 ## V2: Decode Lab
 Enable Decode Mode and scroll below the hero metrics. The five explorer tabs provide project context, selectable conceptual architecture stages, timed illustrative simulations, technology filtering, and a real portfolio source excerpt. Project repository code is not included or verified. No external API calls are made by simulations.
+
+## V3.0
+Decode Mode now includes a DOM-region inspector with pin/clear, simulation play/pause/speed controls, animated links, and a telemetry section. GitHub public API data is cached locally for 15 minutes; refresh can encounter public API rate limits. LeetCode is a profile link and clearly labeled resume snapshot, not a live API integration. Architecture simulations remain illustrative. The inspector uses authored region descriptions, not React runtime internals.
